@@ -1,4 +1,4 @@
 Sidebar
 
 **ANDROID**
-* [[ANDROID : Appel-des-contact]]
+* [[ANDROID : Appel des contact]]
